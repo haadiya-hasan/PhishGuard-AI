@@ -1,9 +1,17 @@
+
 // PhishGuard AI - API Communication
 
 (() => {
     "use strict";
 
-    const API_BASE_URL = "http://127.0.0.1:8000/api";
+    // ==========================================
+    // API Configuration
+    // ==========================================
+
+    const API_BASE_URL =
+        window.PHISHGUARD_API_BASE_URL ||
+        "http://127.0.0.1:8000/api";
+
 
     // ==========================================
     // Generic API Request
@@ -44,7 +52,9 @@
         } catch (error) {
 
             if (error.name === "AbortError") {
-                throw new Error("Request timed out. Please try again.");
+                throw new Error(
+                    "Request timed out. Please try again."
+                );
             }
 
             if (error instanceof TypeError) {

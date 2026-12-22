@@ -1,4 +1,7 @@
+
 # PhishGuard AI - FastAPI Backend
+
+import os
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
@@ -8,8 +11,7 @@ from backend.config import (
     APP_VERSION,
     APP_DESCRIPTION,
     API_PREFIX,
-    ALLOWED_ORIGINS,
-    DEBUG
+    ALLOWED_ORIGINS
 )
 
 from backend.predictor import (
@@ -34,7 +36,7 @@ app = FastAPI(
     title=APP_NAME,
     description=APP_DESCRIPTION,
     version=APP_VERSION,
-    debug=DEBUG,
+    debug=os.getenv("DEBUG", "false").lower() == "true",
     docs_url="/docs",
     redoc_url="/redoc"
 )
@@ -44,9 +46,23 @@ app = FastAPI(
 # Configure CORS Middleware
 # ==========================================
 
+# Add your deployed frontend URL through
+# the FRONTEND_URL environment variable on Render.
+
+frontend_url = os.getenv("FRONTEND_URL", "")
+
+allowed_origins = ALLOWED_ORIGINS.copy()
+
+if frontend_url:
+    allowed_origins.extend(
+        origin.strip()
+        for origin in frontend_url.split(",")
+        if origin.strip()
+    )
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=ALLOWED_ORIGINS,
+    allow_origins=allowed_origins,
     allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"]
