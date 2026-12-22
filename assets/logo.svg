@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 110">
+
+    <!-- Shield outline -->
+    <path d="M50 6 L88 21 V51 C88 76 69 94 50 104
+             C31 94 12 76 12 51 V21 Z" fill="#3b82f6" fill-opacity="0.08" stroke="#3b82f6" stroke-width="4" stroke-linejoin="round"></path>
+
+    <!-- Checkmark -->
+    <path d="M32 54 L45 67 L70 39" stroke="#22d3ee" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+
+</svg>

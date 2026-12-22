@@ -1,0 +1,14 @@
+# Machine Learning Dependencies
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.4.6
+joblib==1.6.0
+
+# Backend Framework
+fastapi
+uvicorn[standard]
+pydantic
+
+# Testing Dependencies
+pytest
+httpx

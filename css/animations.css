@@ -1,0 +1,1080 @@
+
+/* =========================================================
+   PHISHGUARD AI
+   Animation Stylesheet
+   Futuristic + Minimal Motion Design
+========================================================= */
+
+
+/* =========================================================
+   01. ANIMATION VARIABLES
+========================================================= */
+
+:root {
+    --animation-fast: 0.3s;
+    --animation-normal: 0.6s;
+    --animation-slow: 1s;
+
+    --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+
+/* =========================================================
+   02. KEYFRAME ANIMATIONS
+========================================================= */
+
+
+/* Fade In */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* Fade In Up */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Fade In Down */
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Scale In */
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+/* Floating Effect */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+
+/* Reverse Floating Effect */
+
+@keyframes floatReverse {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(10px);
+    }
+}
+
+
+/* Rotation */
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* Reverse Rotation */
+
+@keyframes rotateReverse {
+    from {
+        transform: rotate(360deg);
+    }
+
+    to {
+        transform: rotate(0deg);
+    }
+}
+
+
+/* Pulsing Effect */
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.45;
+    }
+}
+
+
+/* Expanding Pulse */
+
+@keyframes pulseRing {
+    0% {
+        transform: scale(0.8);
+        opacity: 0.7;
+    }
+
+    100% {
+        transform: scale(2.5);
+        opacity: 0;
+    }
+}
+
+
+/* Glowing Shield */
+
+@keyframes shieldGlow {
+    0%, 100% {
+        box-shadow:
+            0 0 25px rgba(59, 130, 246, 0.15),
+            inset 0 0 20px rgba(59, 130, 246, 0.05);
+    }
+
+    50% {
+        box-shadow:
+            0 0 50px rgba(59, 130, 246, 0.30),
+            inset 0 0 30px rgba(59, 130, 246, 0.12);
+    }
+}
+
+
+/* Moving Gradient */
+
+@keyframes gradientMove {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+
+/* Ambient Background Movement */
+
+@keyframes ambientGlow {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate(40px, 30px) scale(1.15);
+    }
+}
+
+
+/* Shimmer Effect */
+
+@keyframes shimmer {
+    from {
+        transform: translateX(-120%) skewX(-20deg);
+    }
+
+    to {
+        transform: translateX(220%) skewX(-20deg);
+    }
+}
+
+
+/* Toast Entry */
+
+@keyframes toastIn {
+    from {
+        opacity: 0;
+        transform: translateX(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+/* Toast Exit */
+
+@keyframes toastOut {
+    from {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    to {
+        opacity: 0;
+        transform: translateX(35px);
+    }
+}
+
+
+/* Error Shake */
+
+@keyframes shake {
+    0%, 100% {
+        transform: translateX(0);
+    }
+
+    20%, 60% {
+        transform: translateX(-5px);
+    }
+
+    40%, 80% {
+        transform: translateX(5px);
+    }
+}
+
+
+/* Scanning Line */
+
+@keyframes scanLine {
+    0% {
+        top: 0;
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;
+    }
+
+    85% {
+        opacity: 1;
+    }
+
+    100% {
+        top: 100%;
+        opacity: 0;
+    }
+}
+
+
+/* =========================================================
+   03. INITIAL PAGE ANIMATIONS
+========================================================= */
+
+.header {
+    animation: fadeInDown 0.7s var(--ease-smooth) both;
+}
+
+.hero-content .eyebrow {
+    animation: fadeInUp 0.7s var(--ease-smooth) 0.1s both;
+}
+
+.hero-title {
+    animation: fadeInUp 0.8s var(--ease-smooth) 0.2s both;
+}
+
+.hero-description {
+    animation: fadeInUp 0.8s var(--ease-smooth) 0.35s both;
+}
+
+.hero-actions {
+    animation: fadeInUp 0.8s var(--ease-smooth) 0.5s both;
+}
+
+.hero-features {
+    animation: fadeInUp 0.8s var(--ease-smooth) 0.65s both;
+}
+
+.hero-visual {
+    animation: scaleIn 1.2s var(--ease-smooth) 0.2s both;
+}
+
+.statistics-section {
+    animation: fadeIn 1s ease 0.4s both;
+}
+
+
+/* =========================================================
+   04. SCROLL REVEAL ANIMATIONS
+
+   JavaScript will add:
+   .reveal-enabled to the HTML element
+   .visible to elements entering the viewport
+
+   Content remains visible if JavaScript is unavailable.
+========================================================= */
+
+.reveal {
+    opacity: 1;
+    transform: none;
+}
+
+html.reveal-enabled .reveal:not(.hero-content):not(.hero-visual) {
+    opacity: 0;
+    transform: translateY(30px);
+
+    transition:
+        opacity 0.8s var(--ease-smooth),
+        transform 0.8s var(--ease-smooth),
+        border-color var(--transition),
+        box-shadow var(--transition);
+}
+
+html.reveal-enabled .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* Staggered Workflow Cards */
+
+.workflow-grid .reveal:nth-child(1) {
+    transition-delay: 0s;
+}
+
+.workflow-grid .reveal:nth-child(2) {
+    transition-delay: 0.08s;
+}
+
+.workflow-grid .reveal:nth-child(3) {
+    transition-delay: 0.16s;
+}
+
+.workflow-grid .reveal:nth-child(4) {
+    transition-delay: 0.24s;
+}
+
+
+/* Staggered Bento Cards */
+
+.bento-grid .reveal:nth-child(2) {
+    transition-delay: 0.06s;
+}
+
+.bento-grid .reveal:nth-child(3) {
+    transition-delay: 0.12s;
+}
+
+.bento-grid .reveal:nth-child(4) {
+    transition-delay: 0.18s;
+}
+
+.bento-grid .reveal:nth-child(5) {
+    transition-delay: 0.24s;
+}
+
+.bento-grid .reveal:nth-child(6) {
+    transition-delay: 0.3s;
+}
+
+
+/* Staggered Performance Cards */
+
+.metrics-grid .reveal:nth-child(2) {
+    transition-delay: 0.06s;
+}
+
+.metrics-grid .reveal:nth-child(3) {
+    transition-delay: 0.12s;
+}
+
+.metrics-grid .reveal:nth-child(4) {
+    transition-delay: 0.18s;
+}
+
+.metrics-grid .reveal:nth-child(5) {
+    transition-delay: 0.24s;
+}
+
+
+/* Staggered Awareness Cards */
+
+.awareness-grid .reveal:nth-child(2) {
+    transition-delay: 0.08s;
+}
+
+.awareness-grid .reveal:nth-child(3) {
+    transition-delay: 0.16s;
+}
+
+.awareness-grid .reveal:nth-child(4) {
+    transition-delay: 0.24s;
+}
+
+
+/* =========================================================
+   05. AMBIENT BACKGROUND ANIMATIONS
+========================================================= */
+
+.glow-blue {
+    animation: ambientGlow 16s ease-in-out infinite;
+}
+
+.glow-cyan {
+    animation: ambientGlow 20s ease-in-out infinite reverse;
+}
+
+
+/* =========================================================
+   06. ANIMATED GRADIENT TEXT
+========================================================= */
+
+.gradient-text {
+    background-size: 200% 200%;
+    animation: gradientMove 8s ease infinite;
+}
+
+
+/* =========================================================
+   07. PULSING STATUS INDICATORS
+========================================================= */
+
+.status-dot {
+    position: relative;
+    animation: pulse 2.5s ease-in-out infinite;
+}
+
+.status-dot::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    border: 1px solid currentColor;
+    border-radius: 50%;
+
+    color: var(--accent);
+
+    animation: pulseRing 2.5s ease-out infinite;
+}
+
+
+/* =========================================================
+   08. CYBERSECURITY RADAR ANIMATIONS
+========================================================= */
+
+
+/* Rotating Radar Sweep */
+
+.radar-sweep {
+    animation: rotate 7s linear infinite;
+}
+
+
+/* Rotating Outer Radar Ring */
+
+.ring-4 {
+    animation: radarRingRotate 35s linear infinite;
+}
+
+@keyframes radarRingRotate {
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+
+/* Central Shield Glow */
+
+.radar-center {
+    animation: shieldGlow 4s ease-in-out infinite;
+}
+
+
+/* Radar Detection Points */
+
+.radar-point {
+    animation: pulse 3s ease-in-out infinite;
+}
+
+.point-1 {
+    animation-delay: 0s;
+}
+
+.point-2 {
+    animation-delay: 0.9s;
+}
+
+.point-3 {
+    animation-delay: 1.8s;
+}
+
+.radar-point::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    border: 1px solid var(--accent);
+    border-radius: 50%;
+
+    animation: pulseRing 3s ease-out infinite;
+}
+
+.point-2::after {
+    animation-delay: 0.9s;
+}
+
+.point-3::after {
+    animation-delay: 1.8s;
+}
+
+
+/* Floating Information Cards */
+
+.floating-card-top {
+    animation: float 6s ease-in-out infinite;
+}
+
+.floating-card-bottom {
+    animation: floatReverse 7s ease-in-out infinite;
+}
+
+
+/* =========================================================
+   09. BUTTON ANIMATIONS
+========================================================= */
+
+.btn-primary {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.btn-primary::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 45%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.18),
+        transparent
+    );
+
+    transform: translateX(-120%) skewX(-20deg);
+    pointer-events: none;
+}
+
+.btn-primary:not(:disabled):hover::before {
+    animation: shimmer 0.9s ease;
+}
+
+.btn svg {
+    transition: transform var(--transition);
+}
+
+.btn:not(:disabled):hover svg:last-child {
+    transform: translateX(2px);
+}
+
+.btn:not(:disabled):active {
+    transform: scale(0.98);
+}
+
+.icon-button:hover svg {
+    transform: scale(1.1);
+}
+
+.icon-button svg {
+    transition: transform var(--transition);
+}
+
+
+/* =========================================================
+   10. SCANNER INPUT ANIMATIONS
+========================================================= */
+
+.input-wrapper:focus-within {
+    animation: inputFocus 0.4s ease forwards;
+}
+
+@keyframes inputFocus {
+    from {
+        box-shadow: 0 0 0 0 rgba(59, 130, 246, 0);
+    }
+
+    to {
+        box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.08);
+    }
+}
+
+.input-wrapper.shake {
+    animation: shake 0.4s ease;
+}
+
+.input-error:not([hidden]) {
+    animation: fadeInUp 0.3s var(--ease-smooth) both;
+}
+
+.example-chip:hover {
+    transform: translateY(-2px);
+}
+
+.example-chip:active {
+    transform: scale(0.97);
+}
+
+
+/* =========================================================
+   11. SCANNING LOADER ANIMATIONS
+========================================================= */
+
+.scan-loader:not([hidden]) {
+    animation: fadeInUp 0.5s var(--ease-smooth) both;
+}
+
+.loader-ring:nth-child(1) {
+    animation: rotate 1.8s linear infinite;
+}
+
+.loader-ring:nth-child(2) {
+    animation: rotateReverse 1.4s linear infinite;
+}
+
+.loader-ring:nth-child(3) {
+    animation: rotate 2.2s linear infinite;
+}
+
+.loader-animation > svg {
+    animation: pulse 1.8s ease-in-out infinite;
+}
+
+
+/* Animated Scanning Line */
+
+.loader-animation::after {
+    content: "";
+
+    position: absolute;
+    left: 15%;
+
+    width: 70%;
+    height: 2px;
+
+    background: var(--gradient-primary);
+    box-shadow: 0 0 12px var(--accent);
+
+    pointer-events: none;
+
+    animation: scanLine 2s linear infinite;
+}
+
+
+/* Progress Bar Shimmer */
+
+.progress-fill {
+    position: relative;
+    overflow: hidden;
+}
+
+.progress-fill::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    width: 50%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.4),
+        transparent
+    );
+
+    animation: shimmer 1.5s linear infinite;
+}
+
+
+/* =========================================================
+   12. SCAN RESULT ANIMATIONS
+========================================================= */
+
+.results-section:not([hidden]) {
+    animation: fadeInUp 0.6s var(--ease-smooth) both;
+}
+
+.results-section:not([hidden]) .verdict-card {
+    animation: fadeInUp 0.6s var(--ease-smooth) 0.1s both;
+}
+
+.results-section:not([hidden]) .risk-card {
+    animation: fadeInUp 0.6s var(--ease-smooth) 0.2s both;
+}
+
+.results-section:not([hidden]) .summary-card {
+    animation: fadeInUp 0.6s var(--ease-smooth) 0.3s both;
+}
+
+.results-section:not([hidden]) .feature-analysis {
+    animation: fadeInUp 0.6s var(--ease-smooth) 0.4s both;
+}
+
+.results-section:not([hidden]) .recommendation-card {
+    animation: fadeInUp 0.6s var(--ease-smooth) 0.5s both;
+}
+
+
+/* Verdict Icon Entry */
+
+.results-section:not([hidden]) .verdict-icon {
+    animation: verdictPop 0.7s var(--ease-smooth) 0.3s both;
+}
+
+@keyframes verdictPop {
+    0% {
+        opacity: 0;
+        transform: scale(0.65);
+    }
+
+    65% {
+        opacity: 1;
+        transform: scale(1.08);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+/* Legitimate Result Glow */
+
+.verdict-card.safe .verdict-icon,
+.verdict-card.legitimate .verdict-icon {
+    box-shadow: 0 0 25px rgba(34, 197, 94, 0.15);
+}
+
+
+/* Warning Result Glow */
+
+.verdict-card.warning .verdict-icon {
+    box-shadow: 0 0 25px rgba(245, 158, 11, 0.15);
+}
+
+
+/* Phishing Result Glow */
+
+.verdict-card.danger .verdict-icon,
+.verdict-card.phishing .verdict-icon {
+    box-shadow: 0 0 25px rgba(239, 68, 68, 0.15);
+}
+
+
+/* Risk Gauge Transition */
+
+.gauge-fill {
+    transition:
+        stroke-dasharray 1.2s var(--ease-smooth),
+        stroke 0.4s ease;
+}
+
+.results-section:not([hidden]) .gauge-value {
+    animation: gaugeValueIn 0.7s ease 0.4s both;
+}
+
+@keyframes gaugeValueIn {
+    from {
+        opacity: 0;
+        transform: translate(-50%, 8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+}
+
+
+/* =========================================================
+   13. CARD HOVER ANIMATIONS
+========================================================= */
+
+.workflow-icon,
+.bento-icon,
+.card-icon {
+    transition:
+        transform var(--transition),
+        box-shadow var(--transition),
+        background var(--transition);
+}
+
+.workflow-card:hover .workflow-icon,
+.bento-card:hover .bento-icon {
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px rgba(59, 130, 246, 0.12);
+}
+
+.bento-card:hover::after {
+    opacity: 0.18;
+}
+
+.bento-card::after {
+    transition: opacity 0.5s ease;
+}
+
+.metric-card > svg,
+.awareness-card > svg {
+    transition: transform var(--transition);
+}
+
+.metric-card:hover > svg,
+.awareness-card:hover > svg {
+    transform: scale(1.15);
+}
+
+.stat-item h2 {
+    transition:
+        color var(--transition),
+        transform var(--transition);
+}
+
+.stat-item:hover h2 {
+    color: var(--primary-light);
+    transform: translateY(-3px);
+}
+
+.model-tags span,
+.tech-stack span {
+    transition:
+        color var(--transition),
+        border-color var(--transition),
+        transform var(--transition);
+}
+
+.model-tags span:hover,
+.tech-stack span:hover {
+    color: var(--accent);
+    border-color: var(--border-hover);
+    transform: translateY(-2px);
+}
+
+
+/* Restore hover movement after scroll reveal */
+
+html.reveal-enabled .workflow-card.reveal.visible:hover,
+html.reveal-enabled .metric-card.reveal.visible:hover,
+html.reveal-enabled .awareness-card.reveal.visible:hover {
+    transform: translateY(-5px);
+    transition-delay: 0s;
+}
+
+
+/* =========================================================
+   14. TABLE & HISTORY ANIMATIONS
+========================================================= */
+
+.history-empty {
+    animation: fadeIn 0.5s ease;
+}
+
+.history-table tbody tr {
+    animation: fadeIn 0.4s ease both;
+}
+
+.history-action {
+    transition:
+        color var(--transition),
+        background var(--transition),
+        transform var(--transition);
+}
+
+.history-action:hover {
+    transform: scale(1.1);
+}
+
+.assessment-badge,
+.result-badge,
+.verdict-badge {
+    animation: fadeIn 0.4s ease both;
+}
+
+
+/* =========================================================
+   15. FAQ ANIMATIONS
+========================================================= */
+
+.faq-item[open] p {
+    animation: fadeInUp 0.35s var(--ease-smooth) both;
+}
+
+.faq-item summary {
+    transition:
+        color var(--transition),
+        background var(--transition);
+}
+
+.faq-item summary:hover {
+    background: var(--bg-hover);
+}
+
+
+/* =========================================================
+   16. CALL TO ACTION ANIMATIONS
+========================================================= */
+
+.cta-icon {
+    animation: float 5s ease-in-out infinite;
+}
+
+.cta-glow {
+    animation: ctaGlow 8s ease-in-out infinite;
+}
+
+@keyframes ctaGlow {
+    0%, 100% {
+        opacity: 0.10;
+    }
+
+    50% {
+        opacity: 0.22;
+    }
+}
+
+
+/* =========================================================
+   17. TOAST NOTIFICATIONS
+========================================================= */
+
+.toast {
+    animation: toastIn 0.4s var(--ease-smooth) both;
+}
+
+.toast.removing {
+    animation: toastOut 0.3s ease forwards;
+}
+
+
+/* =========================================================
+   18. BACK TO TOP BUTTON
+========================================================= */
+
+.back-to-top:not([hidden]) {
+    animation: fadeIn 0.3s ease both;
+}
+
+.back-to-top svg {
+    transition: transform var(--transition);
+}
+
+.back-to-top:hover svg {
+    transform: translateY(-3px);
+}
+
+
+/* =========================================================
+   19. THEME TOGGLE ANIMATION
+========================================================= */
+
+#themeToggle svg {
+    transition: transform 0.4s var(--ease-smooth);
+}
+
+#themeToggle:hover svg {
+    transform: rotate(25deg);
+}
+
+#themeToggle:active svg {
+    transform: rotate(90deg) scale(0.8);
+}
+
+
+/* =========================================================
+   20. MOBILE NAVIGATION ANIMATION
+
+   JavaScript will toggle the .open class.
+========================================================= */
+
+.nav-links.open {
+    animation: fadeInDown 0.3s var(--ease-smooth) both;
+}
+
+
+/* =========================================================
+   21. REDUCED MOTION ACCESSIBILITY
+
+   Respect the user's operating system preferences.
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-delay: 0ms !important;
+        animation-iteration-count: 1 !important;
+
+        transition-duration: 0.01ms !important;
+        transition-delay: 0ms !important;
+
+        scroll-behavior: auto !important;
+    }
+
+    html.reveal-enabled .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+
+    .radar-sweep,
+    .ring-4,
+    .floating-card,
+    .glow,
+    .status-dot,
+    .radar-point,
+    .cta-icon {
+        animation: none !important;
+    }
+
+    .status-dot::after,
+    .radar-point::after,
+    .loader-animation::after,
+    .progress-fill::after {
+        display: none;
+    }
+
+}
+

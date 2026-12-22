@@ -1,0 +1,77 @@
+{
+    "project_name": "PhishGuard AI",
+    "model_name": "Random Forest Classifier",
+    "model_version": "1.0.0",
+    "model_file": "phishing_model.joblib",
+    "model_type": "Binary Classification",
+    "feature_extraction_version": "1.0.0",
+    "created_at": "2026-12-07T15:30:52.470688+00:00",
+    "number_of_features": 27,
+    "feature_names": [
+        "length_url",
+        "length_hostname",
+        "length_path",
+        "ip",
+        "nb_dots",
+        "nb_hyphens",
+        "nb_at",
+        "nb_qm",
+        "nb_and",
+        "nb_eq",
+        "nb_underscore",
+        "nb_percent",
+        "nb_slash",
+        "nb_colon",
+        "nb_comma",
+        "nb_semicolumn",
+        "nb_dollar",
+        "nb_space",
+        "nb_www",
+        "has_https",
+        "punycode",
+        "port",
+        "ratio_digits_url",
+        "ratio_digits_host",
+        "nb_hostname_dots",
+        "length_query",
+        "has_fragment"
+    ],
+    "class_labels": {
+        "0": "Legitimate",
+        "1": "Phishing"
+    },
+    "decision_threshold": 0.5,
+    "hyperparameters": {
+        "max_depth": 20,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1,
+        "min_samples_split": 5,
+        "n_estimators": 300
+    },
+    "dataset_information": {
+        "dataset_name": "dataset_phishing.csv",
+        "total_samples": 11425,
+        "training_samples": 9148,
+        "testing_samples": 2277
+    },
+    "performance_metrics": {
+        "accuracy": 0.8634167764602547,
+        "precision": 0.8346883468834688,
+        "recall": 0.8783269961977186,
+        "f1_score": 0.8559518295507179,
+        "roc_auc": 0.9339202296888338
+    },
+    "software_versions": {
+        "python": "3.13.18",
+        "scikit_learn": "1.6.1",
+        "pandas": "2.2.3",
+        "numpy": "2.4.6",
+        "joblib": "1.6.0"
+    },
+    "limitations": [
+        "Uses URL-based features only.",
+        "Does not visit or inspect website contents.",
+        "Model probabilities are not guaranteed safety scores.",
+        "Predictions may contain false positives and false negatives."
+    ]
+}

@@ -1,0 +1,1781 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="PhishGuard AI - A machine learning powered phishing URL detection system.">
+
+    <meta name="theme-color" content="#080d17">
+
+    <title>PhishGuard AI — Think Before You Click</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+
+    <!-- JavaScript Files -->
+    <script src="js/theme.js" defer></script>
+    <script src="js/api.js" defer></script>
+    <script src="js/history.js" defer></script>
+    <script src="js/scanner.js" defer></script>
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ========================================
+         BACKGROUND EFFECTS
+    ========================================= -->
+
+    <div class="background-effects" aria-hidden="true">
+        <div class="background-grid"></div>
+        <div class="glow glow-blue"></div>
+        <div class="glow glow-cyan"></div>
+        <div class="noise-overlay"></div>
+    </div>
+
+
+    <!-- ========================================
+         NAVIGATION BAR
+    ========================================= -->
+
+    <header class="header" id="header">
+
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a href="#home" class="brand">
+
+                <img src="assets/logo.svg"
+                    alt=""
+                    class="brand-logo">
+
+                <span class="brand-name">
+                    PhishGuard<span class="accent-text"> AI</span>
+                </span>
+
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#scanner" class="nav-link">Scanner</a></li>
+                <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+                <li><a href="#performance" class="nav-link">Performance</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+
+            </ul>
+
+            <div class="nav-actions">
+
+                <button class="icon-button"
+                    id="themeToggle"
+                    type="button"
+                    aria-label="Toggle color theme">
+
+                    <i data-lucide="sun"></i>
+
+                </button>
+
+                <a href="#scanner" class="btn btn-primary nav-cta">
+                    <i data-lucide="scan-line"></i>
+                    Scan URL
+                </a>
+
+                <button class="icon-button menu-toggle"
+                    id="menuToggle"
+                    type="button"
+                    aria-label="Toggle navigation"
+                    aria-controls="navLinks"
+                    aria-expanded="false">
+
+                    <i data-lucide="menu"></i>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- ========================================
+             HERO SECTION
+        ========================================= -->
+
+        <section class="hero section" id="home">
+
+            <div class="container hero-container">
+
+                <div class="hero-content reveal">
+
+                    <div class="eyebrow">
+                        <span class="status-dot"></span>
+                        MACHINE LEARNING POWERED SECURITY
+                    </div>
+
+                    <h1 class="hero-title">
+                        Think before
+                        <span class="gradient-text">you click.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        A smarter approach to digital safety. PhishGuard AI uses a trained Random Forest model to analyze URL characteristics, estimate phishing risk and help you make more informed decisions before visiting suspicious links.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a href="#scanner" class="btn btn-primary btn-large">
+                            <i data-lucide="shield-check"></i>
+                            Analyze a URL
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+
+                        <a href="#how-it-works" class="btn btn-secondary btn-large">
+                            <i data-lucide="circle-play"></i>
+                            How it works
+                        </a>
+
+                    </div>
+
+                    <div class="hero-features">
+
+                        <span>
+                            <i data-lucide="check-circle-2"></i>
+                            ML-based detection
+                        </span>
+
+                        <span>
+                            <i data-lucide="check-circle-2"></i>
+                            Transparent feature analysis
+                        </span>
+
+                        <span>
+                            <i data-lucide="check-circle-2"></i>
+                            No account required
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Animated Cybersecurity Visual -->
+
+                <div class="hero-visual reveal" aria-hidden="true">
+
+                    <div class="radar">
+
+                        <div class="radar-ring ring-1"></div>
+                        <div class="radar-ring ring-2"></div>
+                        <div class="radar-ring ring-3"></div>
+                        <div class="radar-ring ring-4"></div>
+
+                        <div class="radar-crosshair horizontal"></div>
+                        <div class="radar-crosshair vertical"></div>
+
+                        <div class="radar-sweep"></div>
+
+                        <div class="radar-point point-1"></div>
+                        <div class="radar-point point-2"></div>
+                        <div class="radar-point point-3"></div>
+
+                        <div class="radar-center">
+                            <img src="assets/logo.svg" alt="">
+                        </div>
+
+                    </div>
+
+                    <div class="floating-card floating-card-top">
+
+                        <div class="floating-icon cyan">
+                            <i data-lucide="shield-check"></i>
+                        </div>
+
+                        <div>
+                            <span class="small-label">SYSTEM</span>
+                            <strong>Threat Detection</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="floating-card floating-card-bottom">
+
+                        <div class="floating-icon blue">
+                            <i data-lucide="brain-circuit"></i>
+                        </div>
+
+                        <div>
+                            <span class="small-label">ENGINE</span>
+                            <strong>Machine Learning</strong>
+                        </div>
+
+                    </div>
+
+                    <span class="radar-caption">
+                        SECURITY INTELLIGENCE ENGINE
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             PROJECT STATISTICS
+        ========================================= -->
+
+        <section class="statistics-section">
+
+            <div class="container statistics-grid">
+
+                <article class="stat-item">
+                    <i data-lucide="database"></i>
+                    <h2>11,430</h2>
+                    <p>Original Dataset Records</p>
+                </article>
+
+                <article class="stat-item">
+                    <i data-lucide="layers-3"></i>
+                    <h2>27</h2>
+                    <p>Deployment URL Features</p>
+                </article>
+
+                <article class="stat-item">
+                    <i data-lucide="brain-circuit"></i>
+                    <h2>4</h2>
+                    <p>ML Algorithms Compared</p>
+                </article>
+
+                <article class="stat-item">
+                    <i data-lucide="git-branch"></i>
+                    <h2>2</h2>
+                    <p>Classification Categories</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             URL SCANNER SECTION
+        ========================================= -->
+
+        <section class="section scanner-section" id="scanner">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-label">
+                        <i data-lucide="scan-line"></i>
+                        SECURITY SCANNER
+                    </span>
+
+                    <h2>Is that link <span class="gradient-text">safe?</span></h2>
+
+                    <p>
+                        Analyze a website URL to identify potentially
+                        suspicious characteristics.
+                    </p>
+
+                </div>
+
+
+                <!-- Scanner Input Card -->
+
+                <div class="scanner-card glass-card reveal">
+
+                    <div class="card-header">
+
+                        <div class="card-title">
+
+                            <div class="card-icon">
+                                <i data-lucide="globe"></i>
+                            </div>
+
+                            <div>
+                                <h3>URL Analyzer</h3>
+                                <p>Enter a website address to begin.</p>
+                            </div>
+
+                        </div>
+
+                        <span class="system-badge" aria-live="polite">
+                            <span class="status-dot"></span>
+                            Connecting to ML Engine...
+                        </span>
+
+                    </div>
+
+                    <form id="scannerForm" class="scanner-form">
+
+                        <label for="urlInput" class="input-label">
+                            Website URL
+                        </label>
+
+                        <div class="scanner-input-group">
+
+                            <div class="input-wrapper">
+
+                                <i data-lucide="link-2" class="input-icon"></i>
+
+                                <input type="text"
+                                    id="urlInput"
+                                    name="url"
+                                    inputmode="url"
+                                    placeholder="https://example.com"
+                                    autocomplete="off"
+                                    spellcheck="false"
+                                    maxlength="4096"
+                                    required>
+
+                                <button type="button"
+                                    class="input-action"
+                                    id="pasteButton"
+                                    aria-label="Paste URL">
+
+                                    <i data-lucide="clipboard"></i>
+
+                                </button>
+
+                                <button type="button"
+                                    class="input-action"
+                                    id="clearButton"
+                                    aria-label="Clear URL">
+
+                                    <i data-lucide="x"></i>
+
+                                </button>
+
+                            </div>
+
+                            <button type="submit"
+                                class="btn btn-primary scan-button"
+                                id="scanButton">
+
+                                <i data-lucide="scan-line"></i>
+                                <span>Analyze URL</span>
+
+                            </button>
+
+                        </div>
+
+                        <p class="input-error"
+                            id="inputError"
+                            role="alert"
+                            hidden>
+                        </p>
+
+                    </form>
+
+                    <div class="example-urls">
+
+                        <span>Try an example:</span>
+
+                        <button type="button"
+                            class="example-chip"
+                            data-url="https://example.com">
+                            Standard URL
+                        </button>
+
+                        <button type="button"
+                            class="example-chip"
+                            data-url="https://account-login.example.invalid/verify">
+                            Suspicious-looking URL
+                        </button>
+
+                    </div>
+
+                    <div class="privacy-note">
+
+                        <i data-lucide="lock-keyhole"></i>
+
+                        <p>
+                            The scanner is designed to analyze URL
+                            characteristics without opening the submitted website.
+                            Avoid submitting URLs containing private access tokens.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Scanning Animation -->
+
+                <div class="scan-loader glass-card"
+                    id="scanLoader"
+                    role="status"
+                    aria-live="polite"
+                    hidden>
+
+                    <div class="loader-animation">
+
+                        <div class="loader-ring"></div>
+                        <div class="loader-ring"></div>
+                        <div class="loader-ring"></div>
+
+                        <i data-lucide="shield"></i>
+
+                    </div>
+
+                    <h3>Analyzing URL...</h3>
+
+                    <p id="scanStatus">
+                        Extracting website characteristics
+                    </p>
+
+                    <div class="progress-track">
+
+                        <div class="progress-fill"
+                            id="scanProgress">
+                        </div>
+
+                    </div>
+
+                    <span id="progressText">0%</span>
+
+                </div>
+
+
+                <!-- ========================================
+                     SCAN RESULTS
+                ========================================= -->
+
+                <div class="results-section"
+                    id="resultsSection"
+                    aria-live="polite"
+                    hidden>
+
+                    <div class="results-heading">
+
+                        <div>
+                            <span class="section-label">ANALYSIS COMPLETE</span>
+                            <h2>Security Report</h2>
+                        </div>
+
+                        <button type="button"
+                            class="btn btn-secondary"
+                            id="newScanButton">
+
+                            <i data-lucide="refresh-cw"></i>
+                            New Scan
+
+                        </button>
+
+                    </div>
+
+                    <div class="demo-notice" hidden>
+                        <i data-lucide="info"></i>
+                        <p id="demoNotice">No demonstration results are used.</p>
+                    </div>
+                    <div class="privacy-note">
+                        <i data-lucide="shield-alert"></i>
+                        <p>This report uses URL-based features only. Predictions may contain false positives and false negatives. Always verify unfamiliar websites independently.</p>
+                    </div>
+
+
+                    <!-- Result Overview -->
+
+                    <div class="results-grid">
+
+                        <!-- Verdict Card -->
+
+                        <article class="glass-card verdict-card">
+
+                            <span class="card-label">MODEL PREDICTION</span>
+
+                            <div class="verdict-icon" id="verdictIcon">
+                                <i data-lucide="shield-question"></i>
+                            </div>
+
+                            <h3 id="verdictTitle">Awaiting Analysis</h3>
+
+                            <p id="verdictDescription">
+                                No prediction has been generated.
+                            </p>
+
+                            <div class="analyzed-url">
+
+                                <span class="small-label">ANALYZED HOSTNAME</span>
+
+                                <p id="analyzedUrl">—</p>
+
+                            </div>
+
+                            <div class="scan-timestamp">
+
+                                <i data-lucide="clock"></i>
+                                <span id="scanTimestamp">—</span>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- Risk Score Card -->
+
+                        <article class="glass-card risk-card">
+
+                            <span class="card-label">ESTIMATED PHISHING SCORE</span>
+
+                            <div class="risk-gauge">
+
+                                <svg viewBox="0 0 220 135"
+                                    class="gauge-svg"
+                                    aria-hidden="true">
+
+                                    <path class="gauge-track"
+                                        d="M 20 115 A 90 90 0 0 1 200 115"
+                                        fill="none"
+                                        stroke-width="14"
+                                        stroke-linecap="round">
+                                    </path>
+
+                                    <path class="gauge-fill"
+                                        id="gaugeFill"
+                                        d="M 20 115 A 90 90 0 0 1 200 115"
+                                        fill="none"
+                                        stroke-width="14"
+                                        stroke-linecap="round"
+                                        pathLength="100"
+                                        stroke-dasharray="0 100">
+                                    </path>
+
+                                </svg>
+
+                                <div class="gauge-value">
+
+                                    <strong id="riskScore">—</strong>
+                                    <span>Estimated Risk</span>
+
+                                </div>
+
+                            </div>
+
+                            <div class="risk-scale">
+
+                                <span class="risk-low">Low</span>
+                                <span class="risk-medium">Moderate</span>
+                                <span class="risk-high">High</span>
+
+                            </div>
+
+                            <p class="muted-text">
+                                A model score is not a guarantee
+                                that a website is safe or malicious.
+                            </p>
+
+                        </article>
+
+
+                        <!-- Scan Summary Card -->
+
+                        <article class="glass-card summary-card">
+
+                            <span class="card-label">SCAN SUMMARY</span>
+
+                            <div class="summary-item">
+
+                                <i data-lucide="layers"></i>
+
+                                <span>Features Analyzed</span>
+
+                                <strong id="featuresAnalyzed">—</strong>
+
+                            </div>
+
+                            <div class="summary-item">
+
+                                <i data-lucide="alert-triangle"></i>
+
+                                <span>Individual Risk Attribution</span>
+
+                                <strong id="suspiciousCount">—</strong>
+
+                            </div>
+
+                            <div class="summary-item">
+
+                                <i data-lucide="timer"></i>
+
+                                <span>Analysis Time</span>
+
+                                <strong id="analysisTime">—</strong>
+
+                            </div>
+
+                            <div class="summary-item">
+
+                                <i data-lucide="brain-circuit"></i>
+
+                                <span>Detection Model</span>
+
+                                <strong id="activeModel">Awaiting Analysis</strong>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- Feature Analysis -->
+
+                    <div class="glass-card feature-analysis">
+
+                        <div class="card-header">
+
+                            <div class="card-title">
+
+                                <div class="card-icon">
+                                    <i data-lucide="list-checks"></i>
+                                </div>
+
+                                <div>
+                                    <h3>Feature Analysis</h3>
+                                    <p>Explore the 27 numerical characteristics extracted from the submitted URL and used by the ML model.</p>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="table-wrapper">
+
+                            <table class="feature-table">
+
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Feature</th>
+                                        <th scope="col">Observed Value</th>
+                                        <th scope="col">Analysis Status</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody id="featureTableBody">
+
+                                    <tr>
+                                        <td>URL Length</td>
+                                        <td>—</td>
+                                        <td>Not analyzed</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Hostname Length</td>
+                                        <td>—</td>
+                                        <td>Not analyzed</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>HTTPS Presence</td>
+                                        <td>—</td>
+                                        <td>Not analyzed</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>IP Address Presence</td>
+                                        <td>—</td>
+                                        <td>Not analyzed</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Special Characters</td>
+                                        <td>—</td>
+                                        <td>Not analyzed</td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Digit Ratio</td>
+                                        <td>—</td>
+                                        <td>Not analyzed</td>
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Recommendations -->
+
+                    <div class="glass-card recommendation-card">
+
+                        <div class="card-title">
+
+                            <div class="card-icon">
+                                <i data-lucide="lightbulb"></i>
+                            </div>
+
+                            <div>
+                                <h3>Safety Recommendations</h3>
+                                <p>Suggested precautions for this URL.</p>
+                            </div>
+
+                        </div>
+
+                        <ul id="recommendationList">
+
+                            <li>Verify the website address independently.</li>
+
+                            <li>Never enter sensitive information on an unfamiliar website.</li>
+
+                            <li>Do not rely solely on automated predictions.</li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             SCAN HISTORY
+        ========================================= -->
+
+        <section class="section history-section" id="history">
+
+            <div class="container">
+
+                <div class="glass-card history-card reveal">
+
+                    <div class="card-header">
+
+                        <div class="card-title">
+
+                            <div class="card-icon">
+                                <i data-lucide="history"></i>
+                            </div>
+
+                            <div>
+                                <h3>Recent Scans</h3>
+                                <p>Your scan history on this device.</p>
+                            </div>
+
+                        </div>
+
+                        <button type="button"
+                            class="btn btn-secondary"
+                            id="clearHistoryButton">
+
+                            <i data-lucide="trash-2"></i>
+                            Clear History
+
+                        </button>
+
+                    </div>
+
+                    <label class="history-preference">
+
+                        <input type="checkbox" id="saveHistory">
+
+                        Remember scan history on this device
+
+                    </label>
+
+                    <div class="history-empty" id="historyEmpty">
+
+                        <i data-lucide="inbox"></i>
+
+                        <h4>No recent scans</h4>
+
+                        <p>Your recent URL scans will appear here.</p>
+
+                    </div>
+
+                    <div class="table-wrapper" id="historyTable" hidden>
+
+                        <table class="history-table">
+
+                            <thead>
+
+                                <tr>
+                                    <th scope="col">Website</th>
+                                    <th scope="col">Verdict</th>
+                                    <th scope="col">Risk Score</th>
+                                    <th scope="col">Date</th>
+                                    <th scope="col">Action</th>
+                                </tr>
+
+                            </thead>
+
+                            <tbody id="historyTableBody"></tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             HOW IT WORKS
+        ========================================= -->
+
+        <section class="section workflow-section" id="how-it-works">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-label">
+                        <i data-lucide="workflow"></i>
+                        UNDER THE HOOD
+                    </span>
+
+                    <h2>Intelligence behind the <span class="gradient-text">scan.</span></h2>
+
+                    <p>
+                        From a simple URL to a machine learning
+                        prediction in four essential steps.
+                    </p>
+
+                </div>
+
+                <div class="workflow-grid">
+
+                    <article class="glass-card workflow-card reveal">
+
+                        <span class="step-number">01</span>
+
+                        <div class="workflow-icon">
+                            <i data-lucide="link-2"></i>
+                        </div>
+
+                        <h3>URL Input</h3>
+
+                        <p>
+                            Submit a website address. The system
+                            validates the structure of the URL.
+                        </p>
+
+                    </article>
+
+                    <article class="glass-card workflow-card reveal">
+
+                        <span class="step-number">02</span>
+
+                        <div class="workflow-icon">
+                            <i data-lucide="fingerprint"></i>
+                        </div>
+
+                        <h3>Feature Extraction</h3>
+
+                        <p>
+                            Extract measurable characteristics such as
+                            URL length, hostname and suspicious patterns.
+                        </p>
+
+                    </article>
+
+                    <article class="glass-card workflow-card reveal">
+
+                        <span class="step-number">03</span>
+
+                        <div class="workflow-icon">
+                            <i data-lucide="brain-circuit"></i>
+                        </div>
+
+                        <h3>ML Classification</h3>
+
+                        <p>
+                            A trained classification model evaluates
+                            the extracted features to estimate phishing risk.
+                        </p>
+
+                    </article>
+
+                    <article class="glass-card workflow-card reveal">
+
+                        <span class="step-number">04</span>
+
+                        <div class="workflow-icon">
+                            <i data-lucide="file-check-2"></i>
+                        </div>
+
+                        <h3>Security Report</h3>
+
+                        <p>
+                            Receive a predicted class, risk assessment,
+                            feature breakdown and safety recommendations.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             FEATURES - BENTO GRID
+        ========================================= -->
+
+        <section class="section features-section" id="features">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-label">
+                        <i data-lucide="sparkles"></i>
+                        BUILT FOR DIGITAL SAFETY
+                    </span>
+
+                    <h2>More than a <span class="gradient-text">URL scanner.</span></h2>
+
+                    <p>
+                        Designed to make cybersecurity intelligence
+                        accessible and understandable.
+                    </p>
+
+                </div>
+
+                <div class="bento-grid">
+
+                    <article class="glass-card bento-card bento-large reveal">
+
+                        <div class="bento-icon">
+                            <i data-lucide="brain-circuit"></i>
+                        </div>
+
+                        <span class="feature-tag">CORE TECHNOLOGY</span>
+
+                        <h3>Machine Learning Detection</h3>
+
+                        <p>
+                            Supervised learning algorithms identify
+                            patterns associated with phishing websites
+                            using labeled training data.
+                        </p>
+
+                        <div class="model-tags">
+                            <span>Logistic Regression</span>
+                            <span>KNN</span>
+                            <span>Decision Tree</span>
+                            <span>Random Forest</span>
+                        </div>
+
+                    </article>
+
+                    <article class="glass-card bento-card reveal">
+
+                        <div class="bento-icon">
+                            <i data-lucide="chart-no-axes-combined"></i>
+                        </div>
+
+                        <h3>Risk Assessment</h3>
+
+                        <p>
+                            Understand the model's estimated phishing
+                            risk through a clear visual representation.
+                        </p>
+
+                    </article>
+
+                    <article class="glass-card bento-card reveal">
+
+                        <div class="bento-icon">
+                            <i data-lucide="scan-search"></i>
+                        </div>
+
+                        <h3>Transparent Analysis</h3>
+
+                        <p>
+                            Examine individual URL characteristics
+                            instead of receiving only a classification label.
+                        </p>
+
+                    </article>
+
+                    <article class="glass-card bento-card reveal">
+
+                        <div class="bento-icon">
+                            <i data-lucide="lock-keyhole"></i>
+                        </div>
+
+                        <h3>Privacy Conscious</h3>
+
+                        <p>
+                            Designed to inspect URL text without directly
+                            visiting potentially malicious websites.
+                        </p>
+
+                    </article>
+
+                    <article class="glass-card bento-card reveal">
+
+                        <div class="bento-icon">
+                            <i data-lucide="monitor-smartphone"></i>
+                        </div>
+
+                        <h3>Accessible Anywhere</h3>
+
+                        <p>
+                            A responsive interface designed for desktop,
+                            tablet and mobile devices.
+                        </p>
+
+                    </article>
+
+                    <article class="glass-card bento-card bento-wide reveal">
+
+                        <div class="bento-icon">
+                            <i data-lucide="graduation-cap"></i>
+                        </div>
+
+                        <h3>Research Meets Cybersecurity</h3>
+
+                        <p>
+                            An academic machine learning project exploring
+                            the practical application of artificial
+                            intelligence in digital threat detection.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             MODEL PERFORMANCE
+        ========================================= -->
+
+        <section class="section performance-section" id="performance">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-label">
+                        <i data-lucide="chart-column-increasing"></i>
+                        MODEL INTELLIGENCE
+                    </span>
+
+                    <h2>Performance, <span class="gradient-text">measured.</span></h2>
+
+                    <p>
+                        Evaluating the deployed Random Forest classifier on a held-out test set of 2,277 samples using established machine learning metrics.
+                    </p>
+
+                </div>
+
+                <div class="model-status glass-card reveal">
+
+                    <div class="card-icon">
+                        <i data-lucide="cpu"></i>
+                    </div>
+
+                    <div>
+                        <span class="small-label">DEPLOYMENT MODEL</span>
+                        <h3 id="modelName">Loading Model...</h3>
+                        <p id="modelVersion">Retrieving model metadata</p>
+                    </div>
+
+                    <span class="system-badge" aria-live="polite">Connecting</span>
+
+                </div>
+
+
+                <!-- Performance Metrics -->
+
+                <div class="metrics-grid">
+
+                    <article class="glass-card metric-card reveal">
+
+                        <i data-lucide="target"></i>
+
+                        <span>Accuracy</span>
+
+                        <h3 id="accuracyMetric">—</h3>
+
+                        <p>Overall correct predictions</p>
+
+                    </article>
+
+                    <article class="glass-card metric-card reveal">
+
+                        <i data-lucide="crosshair"></i>
+
+                        <span>Precision</span>
+
+                        <h3 id="precisionMetric">—</h3>
+
+                        <p>Correct phishing alerts</p>
+
+                    </article>
+
+                    <article class="glass-card metric-card reveal">
+
+                        <i data-lucide="radar"></i>
+
+                        <span>Recall</span>
+
+                        <h3 id="recallMetric">—</h3>
+
+                        <p>Phishing websites detected</p>
+
+                    </article>
+
+                    <article class="glass-card metric-card reveal">
+
+                        <i data-lucide="scale"></i>
+
+                        <span>F1-Score</span>
+
+                        <h3 id="f1Metric">—</h3>
+
+                        <p>Precision-recall balance</p>
+
+                    </article>
+
+                    <article class="glass-card metric-card reveal">
+
+                        <i data-lucide="activity"></i>
+
+                        <span>ROC-AUC</span>
+
+                        <h3 id="rocMetric">—</h3>
+
+                        <p>Class discrimination ability</p>
+
+                    </article>
+
+                </div>
+
+
+                <!-- Model Comparison Table -->
+
+                <div class="glass-card model-comparison reveal">
+
+                    <div class="card-header">
+
+                        <div class="card-title">
+
+                            <div class="card-icon">
+                                <i data-lucide="chart-bar"></i>
+                            </div>
+
+                            <div>
+                                <h3>Algorithm Comparison</h3>
+                                <p>URL-based baseline cross-validation results.</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="table-wrapper">
+
+                        <table class="model-table">
+
+                            <thead>
+
+                                <tr>
+                                    <th scope="col">Algorithm</th>
+                                    <th scope="col">Accuracy</th>
+                                    <th scope="col">Precision</th>
+                                    <th scope="col">Recall</th>
+                                    <th scope="col">F1-Score</th>
+                                </tr>
+
+                            </thead>
+
+                            <tbody id="modelComparisonBody">
+                                <tr>
+                                    <td>Logistic Regression</td>
+                                    <td>81.28%</td>
+                                    <td>82.19%</td>
+                                    <td>80.75%</td>
+                                    <td>81.45%</td>
+                                </tr>
+                                <tr>
+                                    <td>K-Nearest Neighbors</td>
+                                    <td>84.01%</td>
+                                    <td>84.93%</td>
+                                    <td>83.44%</td>
+                                    <td>84.17%</td>
+                                </tr>
+                                <tr>
+                                    <td>Decision Tree</td>
+                                    <td>80.56%</td>
+                                    <td>81.69%</td>
+                                    <td>79.72%</td>
+                                    <td>80.67%</td>
+                                </tr>
+                                <tr>
+                                    <td>Random Forest <span class="result-badge safe">Selected</span></td>
+                                    <td>85.08%</td>
+                                    <td>84.97%</td>
+                                    <td>85.95%</td>
+                                    <td>85.44%</td>
+                                </tr>
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                    <p class="muted-text">
+                        These results represent baseline grouped cross-validation scores for the URL-based models. Random Forest was selected for further optimization and deployment. The performance cards above display the final model’s held-out test results.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             PHISHING AWARENESS
+        ========================================= -->
+
+        <section class="section awareness-section" id="awareness">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-label">
+                        <i data-lucide="shield-alert"></i>
+                        STAY INFORMED
+                    </span>
+
+                    <h2>Recognize the <span class="gradient-text">red flags.</span></h2>
+
+                    <p>
+                        Awareness is your first line of defense
+                        against phishing attacks.
+                    </p>
+
+                </div>
+
+                <div class="awareness-grid">
+
+                    <article class="glass-card awareness-card reveal">
+
+                        <i data-lucide="link-2-off"></i>
+
+                        <h3>Misleading Domains</h3>
+
+                        <p>
+                            Look for misspelled brand names,
+                            unusual subdomains and unfamiliar domains.
+                        </p>
+
+                    </article>
+
+                    <article class="glass-card awareness-card reveal">
+
+                        <i data-lucide="alarm-clock"></i>
+
+                        <h3>Artificial Urgency</h3>
+
+                        <p>
+                            Be cautious of messages demanding immediate
+                            action or threatening account suspension.
+                        </p>
+
+                    </article>
+
+                    <article class="glass-card awareness-card reveal">
+
+                        <i data-lucide="key-round"></i>
+
+                        <h3>Sensitive Information</h3>
+
+                        <p>
+                            Avoid sharing passwords, OTPs or banking
+                            information through unexpected links.
+                        </p>
+
+                    </article>
+
+                    <article class="glass-card awareness-card reveal">
+
+                        <i data-lucide="shield-question"></i>
+
+                        <h3>Misleading Security Signals</h3>
+
+                        <p>
+                            HTTPS encrypts a connection, but does not
+                            guarantee that a website is trustworthy.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             ABOUT THE PROJECT
+        ========================================= -->
+
+        <section class="section about-section" id="about">
+
+            <div class="container about-grid">
+
+                <div class="about-content reveal">
+
+                    <span class="section-label">
+                        <i data-lucide="info"></i>
+                        ABOUT THE PROJECT
+                    </span>
+
+                    <h2>
+                        Artificial intelligence.
+                        <span class="gradient-text">Real-world impact.</span>
+                    </h2>
+
+                    <p>
+                        PhishGuard AI is a machine learning based
+                        phishing URL detection system developed
+                        as an academic Artificial Intelligence and Cybersecurity project.
+                    </p>
+
+                    <p>
+                        The project investigates how supervised
+                        classification algorithms can identify
+                        potentially malicious websites by learning
+                        patterns from URL characteristics, website
+                        content and domain-related features.
+                    </p>
+
+                    <p>
+                        The academic research includes data cleaning,
+                        exploratory data analysis, feature engineering,
+                        model comparison, hyperparameter tuning and
+                        performance evaluation.
+                    </p>
+
+                    <p>
+                        The working web application integrates a separately trained Random Forest classifier with a FastAPI backend. It extracts 27 URL-based features and generates phishing predictions without visiting submitted websites.
+                    </p>
+
+                    <a href="#scanner" class="btn btn-primary">
+
+                        Explore the Scanner
+                        <i data-lucide="arrow-up-right"></i>
+
+                    </a>
+
+                </div>
+
+                <div class="glass-card project-details reveal">
+
+                    <div class="card-title">
+
+                        <div class="card-icon">
+                            <i data-lucide="folder-code"></i>
+                        </div>
+
+                        <div>
+                            <h3>Project Overview</h3>
+                            <p>Technical specifications</p>
+                        </div>
+
+                    </div>
+
+                    <dl class="project-specifications">
+                        <div>
+                            <dt>Project</dt>
+                            <dd>PhishGuard AI</dd>
+                        </div>
+                        <div>
+                            <dt>Domain</dt>
+                            <dd>AI &amp; Cybersecurity</dd>
+                        </div>
+                        <div>
+                            <dt>Learning Type</dt>
+                            <dd>Supervised Learning</dd>
+                        </div>
+                        <div>
+                            <dt>ML Task</dt>
+                            <dd>Binary Classification</dd>
+                        </div>
+                        <div>
+                            <dt>Original Dataset</dt>
+                            <dd>11,430 records</dd>
+                        </div>
+                        <div>
+                            <dt>Processed Dataset</dt>
+                            <dd>11,425 records</dd>
+                        </div>
+                        <div>
+                            <dt>Deployment Model</dt>
+                            <dd>Random Forest Classifier</dd>
+                        </div>
+                        <div>
+                            <dt>Deployment Features</dt>
+                            <dd>27 URL-based features</dd>
+                        </div>
+                        <div>
+                            <dt>Training Samples</dt>
+                            <dd>9,148</dd>
+                        </div>
+                        <div>
+                            <dt>Testing Samples</dt>
+                            <dd>2,277</dd>
+                        </div>
+                        <div>
+                            <dt>Frontend</dt>
+                            <dd>HTML, CSS, JavaScript</dd>
+                        </div>
+                        <div>
+                            <dt>Backend</dt>
+                            <dd>FastAPI &amp; Uvicorn</dd>
+                        </div>
+                        <div>
+                            <dt>Model Serialization</dt>
+                            <dd>Joblib</dd>
+                        </div>
+                        <div>
+                            <dt>Model Version</dt>
+                            <dd>1.0.0</dd>
+                        </div>
+                    </dl>
+
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span>Pandas</span>
+                        <span>NumPy</span>
+                        <span>Scikit-learn</span>
+                        <span>Matplotlib</span>
+                        <span>Seaborn</span>
+                        <span>FastAPI</span>
+                        <span>Uvicorn</span>
+                        <span>Joblib</span>
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>REST API</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             FREQUENTLY ASKED QUESTIONS
+        ========================================= -->
+
+        <section class="section faq-section" id="faq">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-label">HAVE QUESTIONS?</span>
+
+                    <h2>Frequently asked <span class="gradient-text">questions.</span></h2>
+
+                </div>
+
+                <div class="faq-list">
+                    <details class="faq-item glass-card">
+                        <summary>
+                            What is a phishing website?
+                            <i data-lucide="chevron-down"></i>
+                        </summary>
+                        <p>A phishing website is a fraudulent website designed to deceive users into revealing sensitive information such as passwords, financial details or personal data.</p>
+                    </details>
+
+                    <details class="faq-item glass-card">
+                        <summary>
+                            How does PhishGuard AI detect phishing?
+                            <i data-lucide="chevron-down"></i>
+                        </summary>
+                        <p>PhishGuard AI extracts 27 numerical features from the submitted URL and processes them through a trained Random Forest classifier to predict whether the URL is likely to be legitimate or phishing.</p>
+                    </details>
+
+                    <details class="faq-item glass-card">
+                        <summary>
+                            Does the scanner visit submitted websites?
+                            <i data-lucide="chevron-down"></i>
+                        </summary>
+                        <p>No. The scanner analyzes the structure and characteristics of the URL without directly opening the submitted website or inspecting its contents.</p>
+                    </details>
+
+                    <details class="faq-item glass-card">
+                        <summary>
+                            How accurate is PhishGuard AI?
+                            <i data-lucide="chevron-down"></i>
+                        </summary>
+                        <p>Version 1.0.0 of the deployed Random Forest model achieved approximately 86.34% accuracy and a ROC-AUC of 0.9339 on its held-out test dataset. Performance may vary on unfamiliar or newly created phishing URLs.</p>
+                    </details>
+
+                    <details class="faq-item glass-card">
+                        <summary>
+                            Can PhishGuard AI guarantee website safety?
+                            <i data-lucide="chevron-down"></i>
+                        </summary>
+                        <p>No. Machine learning models can produce false positives and false negatives. Predictions are advisory and should not replace independent verification or professional cybersecurity tools.</p>
+                    </details>
+
+                    <details class="faq-item glass-card">
+                        <summary>
+                            Is my scan history stored?
+                            <i data-lucide="chevron-down"></i>
+                        </summary>
+                        <p>Scan history is available during your current session. If you enable persistent history, records are saved using your browser’s LocalStorage. History stores hostnames rather than full URLs, along with prediction results, risk scores, timestamps and record metadata. You can delete these records at any time.</p>
+                    </details>
+
+                    <details class="faq-item glass-card">
+                        <summary>
+                            What does the phishing risk score mean?
+                            <i data-lucide="chevron-down"></i>
+                        </summary>
+                        <p>The phishing risk score represents the model’s estimated probability of the phishing class, expressed as a percentage. It is not a calibrated measure of actual website safety.</p>
+                    </details>
+
+                    <details class="faq-item glass-card">
+                        <summary>
+                            Why was Random Forest selected?
+                            <i data-lucide="chevron-down"></i>
+                        </summary>
+                        <p>Random Forest achieved the strongest overall baseline performance among the four URL-based classification algorithms evaluated during development. It was subsequently optimized and selected as the deployment model.</p>
+                    </details>
+
+                    <details class="faq-item glass-card">
+                        <summary>
+                            Is PhishGuard AI a replacement for antivirus software?
+                            <i data-lucide="chevron-down"></i>
+                        </summary>
+                        <p>No. PhishGuard AI is an academic cybersecurity awareness and URL analysis tool. It complements existing security practices but does not replace antivirus software, browser protection or professional cybersecurity solutions.</p>
+                    </details>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             CALL TO ACTION
+        ========================================= -->
+
+        <section class="section cta-section">
+
+            <div class="container">
+
+                <div class="cta-card glass-card reveal">
+
+                    <div class="cta-glow" aria-hidden="true"></div>
+
+                    <i data-lucide="shield-check" class="cta-icon"></i>
+
+                    <h2>
+                        One click can
+                        <span class="gradient-text">change everything.</span>
+                    </h2>
+
+                    <p>
+                        Stay curious. Stay informed. Stay secure.
+                    </p>
+
+                    <a href="#scanner" class="btn btn-primary btn-large">
+
+                        <i data-lucide="scan-line"></i>
+                        Analyze a URL
+                        <i data-lucide="arrow-up-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ========================================
+         FOOTER
+    ========================================= -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+
+                    <a href="#home" class="brand">
+
+                        <img src="assets/logo.svg"
+                            alt=""
+                            class="brand-logo">
+
+                        <span class="brand-name">
+                            PhishGuard<span class="accent-text"> AI</span>
+                        </span>
+
+                    </a>
+
+                    <p>
+                        Exploring the intersection of artificial
+                        intelligence and cybersecurity.
+                    </p>
+
+                    <span class="footer-tagline">
+                        THINK BEFORE YOU CLICK.
+                    </span>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h4>Navigation</h4>
+
+                    <a href="#home">Home</a>
+                    <a href="#scanner">URL Scanner</a>
+                    <a href="#history">Scan History</a>
+                    <a href="#performance">Model Performance</a>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h4>Resources</h4>
+
+                    <a href="#how-it-works">How It Works</a>
+                    <a href="#awareness">Phishing Awareness</a>
+                    <a href="#about">About Project</a>
+                    <a href="#faq">FAQs</a>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h4>Technology</h4>
+
+                    <span>Machine Learning</span>
+                    <span>Python &amp; Scikit-learn</span>
+                    <span>HTML, CSS &amp; JavaScript</span>
+                    <span>FastAPI &amp; REST API</span>
+                    <span>Random Forest Classifier</span>
+
+                </div>
+
+            </div>
+
+            <div class="footer-disclaimer">
+
+                <i data-lucide="info"></i>
+
+                <p>
+                    PhishGuard AI is an academic research project.
+                    Automated predictions are advisory and should
+                    not replace professional cybersecurity tools
+                    or independent verification.
+                </p>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; <span id="currentYear">2026</span>
+                    PhishGuard AI. Academic ML Project.
+                </p>
+
+                <span>
+                    Designed for a safer digital world.
+                </span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ========================================
+         TOAST NOTIFICATIONS
+    ========================================= -->
+
+    <div class="toast-container"
+        id="toastContainer"
+        aria-live="polite">
+    </div>
+
+
+    <!-- ========================================
+         BACK TO TOP BUTTON
+    ========================================= -->
+
+    <button type="button"
+        class="back-to-top"
+        id="backToTop"
+        aria-label="Back to top"
+        hidden>
+
+        <i data-lucide="arrow-up"></i>
+
+    </button>
+
+
+    <!-- JavaScript Disabled Message -->
+
+    <noscript>
+
+        <p>
+            Please enable JavaScript to use the interactive
+            features of PhishGuard AI.
+        </p>
+
+    </noscript>
+
+</body>
+</html>
